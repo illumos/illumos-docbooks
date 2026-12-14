@@ -62,7 +62,7 @@ $(OUTDIR)/%/index.html:
 	cp src/xslt/style.css $(OUTDIR)/$*
 	mkdir $(OUTDIR)/$*/figures; \
 	cp src/xslt/phoenix.svg $(OUTDIR)/$*/figures
-	if [[ -d raw/$*/figures ]]; then \
+	if [ -d raw/$*/figures ]; then \
 		for figure in raw/$*/figures/*.eps; do \
 			$(MOGRIFY) -quiet $(MOGRIFY_OPTS) \
 			    -path $(OUTDIR)/$*/figures "$${figure}[0]"; \

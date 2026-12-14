@@ -65,8 +65,7 @@
 			</xsl:when>
 			<xsl:when test="$latex.encoding='utf8'">
 				<xsl:text>\usepackage[T2A,T2D,T1]{fontenc}&#10;</xsl:text>
-				<xsl:text>\usepackage{ucs}&#10;</xsl:text>
-				<xsl:text>\usepackage[utf8x]{inputenc}&#10;</xsl:text>
+				<xsl:text>\usepackage[utf8]{inputenc}&#10;</xsl:text>
 				<xsl:text>\def\hyperparamadd{unicode=true}&#10;</xsl:text>
 				<xsl:text>\usepackage{lmodern}&#10;</xsl:text>
 
