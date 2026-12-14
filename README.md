@@ -27,6 +27,16 @@ pkgin install \
     texlive-collection-latexextra
 ```
 
+On Ubuntu 24.04, install the equivalent packages with:
+
+```
+sudo apt install --no-install-recommends \
+    make maven imagemagick ghostscript dblatex \
+    texlive-font-utils texlive-lang-cyrillic
+```
+
+The Ubuntu `make` package provides both `make` and `gmake`.
+
 The build tools are based on the old Solbook build tools, which were
 licensed under a combo GPL/CDDL.
 
